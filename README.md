@@ -12,7 +12,7 @@ A command-line application built with JavaScript and Node.js that generates a mu
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/Ryadboussaid/prime-tables.git
    ```
 
 2. Navigate to the project folder:
@@ -24,7 +24,7 @@ A command-line application built with JavaScript and Node.js that generates a mu
 3. Run the application:
 
    ```bash
-   node index.js
+   npm start
    ```
 
 4. Enter a positive whole number when prompted.
